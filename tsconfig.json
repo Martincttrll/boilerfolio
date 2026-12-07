@@ -1,0 +1,17 @@
+{
+  "extends": "astro/tsconfigs/strict",
+  "include": [".astro/types.d.ts", "**/*"],
+  "exclude": ["dist"],
+  "compilerOptions": {
+    "paths": {
+      "@styles/*": ["./src/styles/*"],
+      "@app/*": ["./src/app/*"],
+      "@utils/*": ["./src/app/utils/*"],
+      "@components/*": ["./src/app/components/*"],
+      "@classes/*": ["./src/app/classes/*"],
+      "@animations/*": ["./src/app/animations/*"],
+      "@pages/*": ["./src/app/pages/*"],
+      "@canvas/*": ["./src/app/components/Canvas/*"]
+    }
+  }
+}

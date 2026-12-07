@@ -1,0 +1,7 @@
+{
+  "name": "Boilerfolio",
+  "short_name": "Boilerfolio",
+  "theme_color": "#ffffff",
+  "background_color": "#ffffff",
+  "display": "standalone"
+}

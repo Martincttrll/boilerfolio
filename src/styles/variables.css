@@ -1,0 +1,7 @@
+:root {
+  --black: #000000;
+  --white: #ffffff;
+  --primary: var(--black);
+
+  --font-main: system-ui, sans-serif;
+}

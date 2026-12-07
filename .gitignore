@@ -1,14 +1,18 @@
-node_modules
-dist
-_site
-package-lock.json
+# build output
+dist/
 
+# generated types
+.astro/
 
+# dependencies
+node_modules/
+
+# logs
+npm-debug.log*
+
+# environment variables
 .env
-.env.local
-.env.development
-.env.production
-
+.env.*
 
 .vscode
 .DS_Store

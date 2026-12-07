@@ -1,0 +1,24 @@
+html {
+  font-size: calc(100vw / 1920 * 10);
+  touch-action: manipulation;
+
+  @media (--phone) {
+    font-size: calc(100vw / 750 * 10);
+  }
+}
+
+body {
+  font-family: var(--font-main);
+  color: var(--primary);
+}
+
+.content {
+  min-height: 100dvh;
+}
+
+.webgl {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+}

@@ -1,0 +1,15 @@
+body {
+  font-size: 1.6rem;
+  @media (--tablet) {
+    font-size: 3rem;
+  }
+}
+
+h1 {
+  font-size: 10rem;
+  margin-top: 10rem;
+
+  @media (--tablet) {
+    font-size: 20rem;
+  }
+}

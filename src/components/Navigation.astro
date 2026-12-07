@@ -1,0 +1,112 @@
+<nav class="nav__wrapper">
+  <a href="/" class="nav__logo">Boilerfolio</a>
+  <button class="nav__menu__btn" type="button">
+    <span class="nav__menu__btn__text menu">menu</span>
+    <span class="nav__menu__btn__text close">fermer</span>
+  </button>
+</nav>
+<div class="nav__menu__wrapper">
+  <a href="/" class="nav__menu__link">Accueil</a>
+  <a href="/contact/" class="nav__menu__link">Contact</a>
+</div>
+
+<style>
+  .nav__wrapper {
+    position: sticky;
+    z-index: 4;
+    display: none;
+    justify-content: space-between;
+    padding: 2.5rem;
+
+    @media (--tablet) {
+      padding: 20px;
+    }
+
+    &.active {
+      display: flex;
+    }
+  }
+
+  .nav__logo {
+    color: inherit;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 2rem;
+
+    @media (--tablet) {
+      font-size: 8rem;
+    }
+  }
+
+  .nav__menu__btn {
+    position: relative;
+    width: 30px;
+    height: 10px;
+    padding: 0;
+    border: 0;
+    background: none;
+    color: inherit;
+    font: inherit;
+    font-weight: bold;
+    font-size: 14px;
+    text-transform: uppercase;
+    cursor: pointer;
+  }
+
+  .nav__menu__btn__text {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    pointer-events: none;
+  }
+
+  .nav__menu__btn__text.close {
+    opacity: 0;
+  }
+
+  .nav__menu__wrapper {
+    position: absolute;
+    inset: 0;
+    z-index: 3;
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    background-color: rgb(0 0 0 / 0.6);
+    backdrop-filter: blur(10px);
+  }
+
+  .nav__menu__link {
+    position: relative;
+    margin-bottom: 50px;
+    opacity: 0;
+    color: var(--white);
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 5rem;
+    pointer-events: none;
+
+    @media (--tablet) {
+      font-size: 8rem;
+    }
+
+    &::before {
+      content: "";
+      position: absolute;
+      top: 40%;
+      left: -20px;
+      width: 0;
+      height: 0.8rem;
+      background-color: currentColor;
+      transition: width 0.5s ease;
+    }
+
+    &:hover::before,
+    &.current::before {
+      width: calc(100% + 40px);
+    }
+  }
+</style>

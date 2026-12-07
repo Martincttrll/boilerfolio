@@ -1,0 +1,45 @@
+---
+import "lenis/dist/lenis.css";
+import "@styles/global.css";
+import Preloader from "../components/Preloader.astro";
+import Navigation from "../components/Navigation.astro";
+import Footer from "../components/Footer.astro";
+
+interface Props {
+  title?: string;
+  template: "home" | "contact";
+}
+
+const { title = "Boilerfolio", template } = Astro.props;
+---
+
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{title}</title>
+
+    <meta name="description" content="Boilerfolio desc" />
+
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="shortcut icon" href="/favicon.ico" />
+    <meta name="apple-mobile-web-app-title" content="Boilerfolio" />
+    <link rel="manifest" href="/site.webmanifest" />
+  </head>
+
+  <body style="visibility:hidden">
+    <Preloader disabled={true} />
+    <Navigation />
+
+    <div class="content" data-template={template}>
+      <slot />
+    </div>
+
+    <Footer/>
+
+    <script>
+      import "@app/index";
+    </script>
+  </body>
+</html>
